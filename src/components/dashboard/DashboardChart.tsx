@@ -79,10 +79,10 @@ export const DashboardChart = ({ data, type, dataKey = 'value', color = 'hsl(var
               data={data}
               cx="50%"
               cy="50%"
-              outerRadius={80}
+              outerRadius="80%"
               fill="#8884d8"
               dataKey={dataKey}
-              label={({ name, percent }) => `${name} ${(percent * 100).toFixed(0)}%`}
+              label={false}
             >
               {data.map((_, index) => (
                 <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
