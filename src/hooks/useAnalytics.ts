@@ -26,7 +26,7 @@ interface AnalyticsResponse {
     json: WebsiteAnalytics;
     pairedItem: { item: number };
   }>;
-  youtube_analytics: Array<{
+  youtube_analytics?: Array<{
     json: YouTubeAnalytics;
     pairedItem: { item: number };
   }>;
@@ -46,6 +46,7 @@ export const useAnalytics = () => {
   return useQuery({
     queryKey: ['analytics'],
     queryFn: fetchAnalytics,
-    refetchInterval: 60000, // Refetch every minute
+    enabled: false, // Don't auto-fetch on mount
+    retry: 2,
   });
 };
