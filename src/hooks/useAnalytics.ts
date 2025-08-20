@@ -32,7 +32,7 @@ interface AnalyticsResponse {
   }>;
 }
 
-const WEBHOOK_URL = 'https://camelliot.app.n8n.cloud/webhook-test/fed1d7c7-322f-409e-8fc1-cda9de4f493e';
+const WEBHOOK_URL = 'https://camelliot.app.n8n.cloud/webhook/fed1d7c7-322f-409e-8fc1-cda9de4f493e';
 
 const fetchAnalytics = async (): Promise<AnalyticsResponse> => {
   const response = await fetch(WEBHOOK_URL);
