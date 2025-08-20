@@ -19,17 +19,15 @@ export const TrafficSourcesCard = ({ data }: TrafficSourcesCardProps) => {
         type="pie" 
         dataKey="value"
       />
-      <div className="mt-6 space-y-3">
+      <div className="mt-4 grid grid-cols-2 gap-2">
         {data.map((source) => (
-          <div key={source.name} className="flex items-center justify-between">
-            <div className="flex items-center gap-3 min-w-0 flex-1">
-              <div 
-                className="w-3 h-3 rounded-full flex-shrink-0" 
-                style={{ backgroundColor: source.color }}
-              />
-              <span className="text-sm text-text-secondary truncate">{source.name}</span>
-            </div>
-            <span className="text-sm font-semibold text-text-primary">
+          <div key={source.name} className="flex items-center gap-2">
+            <div 
+              className="w-3 h-3 rounded-full" 
+              style={{ backgroundColor: source.color }}
+            />
+            <span className="text-sm text-text-secondary">{source.name}</span>
+            <span className="text-sm font-medium text-text-primary ml-auto">
               {source.value}%
             </span>
           </div>
