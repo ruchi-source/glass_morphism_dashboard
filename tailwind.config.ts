@@ -61,7 +61,26 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
+				},
+				glass: {
+					DEFAULT: 'hsl(var(--glass-bg) / var(--glass-opacity))',
+					border: 'hsl(var(--glass-border) / var(--glass-border-opacity))',
+					shadow: 'hsl(var(--glass-shadow))',
+					glow: 'hsl(var(--glass-glow))'
+				},
+				text: {
+					primary: 'hsl(var(--text-primary))',
+					secondary: 'hsl(var(--text-secondary))',
+					muted: 'hsl(var(--text-muted))'
 				}
+			},
+			backgroundImage: {
+				'gradient-bg': 'var(--gradient-bg)',
+				'gradient-primary': 'var(--gradient-primary)',
+				'gradient-glow': 'var(--gradient-glow)'
+			},
+			backdropBlur: {
+				'glass': 'var(--backdrop-blur)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
