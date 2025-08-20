@@ -11,9 +11,9 @@ const Dashboard = () => {
   const { data: analyticsData, isLoading, error, refetch } = useAnalytics();
 
   const processedData = useMemo(() => {
-    if (!analyticsData || !analyticsData[0]) return null;
+    if (!analyticsData) return null;
 
-    const data = analyticsData[0];
+    const data = analyticsData;
     
     // Process website analytics
     const websiteMetrics = {
